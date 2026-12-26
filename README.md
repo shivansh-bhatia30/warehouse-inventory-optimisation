@@ -1,6 +1,6 @@
 # Supply Chain: Demand Forecasting, Warehouse Network Design & Inventory Policy
 
-End-to-end supply-chain planning for a fictional Indian packaged-foods company (same simulated data as project 03: 12 products, 15 cities, 60 million units a year): forecast demand, decide where to put warehouses, then set inventory levels and test them in simulation.
+End-to-end supply-chain planning for a fictional Indian packaged-foods company (same simulated data as project demand pricing analytics : 12 products, 15 cities, 60 million units a year): forecast demand, decide where to put warehouses, then set inventory levels and test them in simulation.
 
 ## Part A: Demand forecasting
 Weekly national demand per product. Models are trained on 2022–23 and tested out-of-sample on 2024:
