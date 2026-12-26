@@ -1,0 +1,46 @@
+{
+  "avg_mape_snaive": 8.4,
+  "avg_mape_hw": 8.3,
+  "network_scenarios": [
+    {
+      "warehouses": 3,
+      "sites": "Hyderabad, Lucknow, Ahmedabad",
+      "transport_cr": 8.57,
+      "fixed_cr": 7.7,
+      "total_cr": 16.27
+    },
+    {
+      "warehouses": 4,
+      "sites": "Kolkata, Hyderabad, Lucknow, Ahmedabad",
+      "transport_cr": 6.18,
+      "fixed_cr": 10.7,
+      "total_cr": 16.88
+    },
+    {
+      "warehouses": 5,
+      "sites": "Kolkata, Bengaluru, Nagpur, Lucknow, Ahmedabad",
+      "transport_cr": 5.41,
+      "fixed_cr": 13.2,
+      "total_cr": 18.61
+    },
+    {
+      "warehouses": 6,
+      "sites": "Delhi, Kolkata, Bengaluru, Nagpur, Lucknow, Ahmedabad",
+      "transport_cr": 3.49,
+      "fixed_cr": 17.2,
+      "total_cr": 20.69
+    }
+  ],
+  "optimal_sites": [
+    "Hyderabad",
+    "Lucknow",
+    "Ahmedabad"
+  ],
+  "optimal_total_cost_cr": 16.27,
+  "metro_benchmark_cost_cr": 17.91,
+  "saving_vs_metro_pct": 9.1,
+  "avg_fill_rate_pct": 99.9,
+  "min_fill_rate_pct": 98.71,
+  "avg_inventory_cr": 6.74,
+  "risk_pooling_ss_saving_pct": 41.3
+}

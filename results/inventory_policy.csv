@@ -1,0 +1,37 @@
+warehouse,sku_id,safety_stock,eoq,fill_rate_%,avg_inventory_value_lakh,product
+Ahmedabad,101,15641,149987,99.98,15.02,Masala Chips 100g
+Ahmedabad,102,10456,89734,100.0,16.47,Bhujia 200g
+Ahmedabad,103,6061,68331,99.72,8.35,Peanut Chikki 150g
+Ahmedabad,104,23010,169166,100.0,13.84,Cream Biscuits 120g
+Ahmedabad,201,19842,133682,100.0,15.23,Mango Drink 600ml
+Ahmedabad,202,7657,96150,100.0,10.33,Lemon Soda 500ml
+Ahmedabad,203,6262,119963,99.6,6.72,Masala Chaas 200ml
+Ahmedabad,204,2672,27247,100.0,12.82,Instant Coffee 50g
+Ahmedabad,301,4080,38296,100.0,21.71,Basmati Rice 1kg
+Ahmedabad,302,4209,25261,99.86,34.52,Atta 5kg
+Ahmedabad,303,3478,29653,100.0,22.04,Toor Dal 1kg
+Ahmedabad,304,3973,27057,100.0,23.56,Mustard Oil 1L
+Hyderabad,101,24600,188101,100.0,20.47,Masala Chips 100g
+Hyderabad,102,15448,109071,100.0,21.04,Bhujia 200g
+Hyderabad,103,10874,91526,99.94,10.36,Peanut Chikki 150g
+Hyderabad,104,30793,195695,99.88,14.36,Cream Biscuits 120g
+Hyderabad,201,21543,139294,100.0,16.45,Mango Drink 600ml
+Hyderabad,202,13660,128422,100.0,13.1,Lemon Soda 500ml
+Hyderabad,203,10481,155201,100.0,9.06,Masala Chaas 200ml
+Hyderabad,204,3738,32224,100.0,15.11,Instant Coffee 50g
+Hyderabad,301,6390,47926,100.0,29.77,Basmati Rice 1kg
+Hyderabad,302,7234,33116,100.0,41.88,Atta 5kg
+Hyderabad,303,5688,37921,100.0,30.01,Toor Dal 1kg
+Hyderabad,304,5151,30808,100.0,27.82,Mustard Oil 1L
+Lucknow,101,18233,161939,100.0,17.43,Masala Chips 100g
+Lucknow,102,11511,94154,98.71,17.93,Bhujia 200g
+Lucknow,103,7963,78323,100.0,9.31,Peanut Chikki 150g
+Lucknow,104,23097,169486,100.0,13.74,Cream Biscuits 120g
+Lucknow,201,15433,117896,100.0,13.83,Mango Drink 600ml
+Lucknow,202,11708,118894,100.0,13.38,Lemon Soda 500ml
+Lucknow,203,7916,134877,99.64,7.95,Masala Chaas 200ml
+Lucknow,204,2846,28120,99.1,12.97,Instant Coffee 50g
+Lucknow,301,4306,39343,99.84,25.75,Basmati Rice 1kg
+Lucknow,302,5516,28916,100.0,42.92,Atta 5kg
+Lucknow,303,5593,37604,99.63,26.91,Toor Dal 1kg
+Lucknow,304,3799,26456,100.0,22.26,Mustard Oil 1L

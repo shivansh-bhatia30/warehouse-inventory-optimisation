@@ -1,0 +1,13 @@
+sku_id,product,category,base_price,unit_cost
+101,Masala Chips 100g,Snacks,30,17
+102,Bhujia 200g,Snacks,55,31
+103,Peanut Chikki 150g,Snacks,40,22
+104,Cream Biscuits 120g,Snacks,25,14
+201,Mango Drink 600ml,Beverages,40,21
+202,Lemon Soda 500ml,Beverages,35,18
+203,Masala Chaas 200ml,Beverages,20,11
+204,Instant Coffee 50g,Beverages,150,85
+301,Basmati Rice 1kg,Staples,140,105
+302,Atta 5kg,Staples,260,205
+303,Toor Dal 1kg,Staples,160,122
+304,Mustard Oil 1L,Staples,190,150

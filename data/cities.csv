@@ -1,0 +1,16 @@
+city_id,city,state,region,population_m,lat,lon
+1,Delhi,Delhi,North,32.9,28.61,77.21
+2,Mumbai,Maharashtra,West,21.3,19.08,72.88
+3,Kolkata,West Bengal,East,15.3,22.57,88.36
+4,Bengaluru,Karnataka,South,13.6,12.97,77.59
+5,Chennai,Tamil Nadu,South,11.8,13.08,80.27
+6,Hyderabad,Telangana,South,10.8,17.39,78.49
+7,Ahmedabad,Gujarat,West,8.6,23.02,72.57
+8,Pune,Maharashtra,West,7.2,18.52,73.86
+9,Surat,Gujarat,West,7.8,21.17,72.83
+10,Jaipur,Rajasthan,North,4.2,26.91,75.79
+11,Lucknow,Uttar Pradesh,North,3.9,26.85,80.95
+12,Kanpur,Uttar Pradesh,North,3.2,26.45,80.33
+13,Nagpur,Maharashtra,Central,3.1,21.15,79.09
+14,Indore,Madhya Pradesh,Central,3.3,22.72,75.86
+15,Patna,Bihar,East,2.6,25.59,85.14

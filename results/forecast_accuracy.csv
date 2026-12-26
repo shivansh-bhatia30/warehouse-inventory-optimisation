@@ -1,0 +1,13 @@
+sku_id,MAPE seasonal-naive %,MAPE Holt-Winters %,product
+101,10.1,7.9,Masala Chips 100g
+102,9.1,7.4,Bhujia 200g
+103,11.7,11.8,Peanut Chikki 150g
+104,9.6,12.8,Cream Biscuits 120g
+201,8.2,12.4,Mango Drink 600ml
+202,9.2,7.3,Lemon Soda 500ml
+203,8.5,7.4,Masala Chaas 200ml
+204,8.1,8.4,Instant Coffee 50g
+301,6.6,4.8,Basmati Rice 1kg
+302,6.7,5.7,Atta 5kg
+303,6.5,5.7,Toor Dal 1kg
+304,6.6,8.2,Mustard Oil 1L
